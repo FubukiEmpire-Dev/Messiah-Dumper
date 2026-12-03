@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "binary": {
+    "sha256": "da7ed1313dfb1911c7931a47b607e3b3ef0cc602709caf8f1b5bbd182ab762f8",
+    "size": 118845672,
+    "build_id": "b33fb099769388869d008dbe937c59cbc8ef6a0b",
+    "architecture": "aarch64"
+  },
+  "proofs": [
+    {"label": "Actor manager global getter", "address": "0x48f5054", "bytes": "a85a01f0005940f9"},
+    {"label": "Entity actor-component index +0xA1", "address": "0x329c7c4", "bytes": "a886c239"},
+    {"label": "Require component presence bit after sign extension", "address": "0x329c7c8", "bytes": "281cf836"},
+    {"label": "Entity component array +0x40", "address": "0x329c7cc", "bytes": "a92240f9"},
+    {"label": "Mask index with 0x7F", "address": "0x329c7d0", "bytes": "08194092"},
+    {"label": "Eight-byte component slots", "address": "0x329c7d4", "bytes": "287968f8"},
+    {"label": "Component actor +0xB8", "address": "0x329c7dc", "bytes": "165d40f9"},
+    {"label": "Synchronize actor pointer +0xB8", "address": "0x3256b78", "bytes": "685e00f9"},
+    {"label": "Props component +0x18, second STP slot", "address": "0x48f5c60", "bytes": "1f0401a9"},
+    {"label": "Actor props field +0x238", "address": "0x48ec3e8", "bytes": "97e20891"},
+    {"label": "Store props at actor field", "address": "0x48ec48c", "bytes": "f60200f9"},
+    {"label": "Actor InWorld +0x173", "address": "0x3256078", "bytes": "08cc4539"},
+    {"label": "PyCharCtrlComponent native pointer +0x18", "address": "0x5697b40", "bytes": "a00e40f9"},
+    {"label": "CharCtrlComponent physics space +0xA8", "address": "0x5484a80", "bytes": "765640f9"},
+    {"label": "Native component entity +0x40", "address": "0x328f6fc", "bytes": "152140f9"},
+    {"label": "Entity position +0x7C, first eight bytes", "address": "0x5484a1c", "bytes": "09c347f8"},
+    {"label": "Entity position third float +0x84", "address": "0x5484a20", "bytes": "0a8740b9"},
+    {"label": "Entity world transform +0x58", "address": "0x328f710", "bytes": "a082c53c"},
+    {"label": "Skeleton Pose +0x18", "address": "0x25bb66c", "bytes": "000c40f9"},
+    {"label": "Bone stride 0xA0", "address": "0x25ac8c0", "bytes": "09148052"},
+    {"label": "Pose bone array +0x10", "address": "0x25ac8c4", "bytes": "6a0a40f9"},
+    {"label": "Bone transform +0x30", "address": "0x4c48090", "bytes": "808641ad"},
+    {"label": "Bone parent signed int16 +0x94", "address": "0x4c48280", "bytes": "882a8179"},
+    {"label": "Metadata at bone end-0x18 = bone+0x88", "address": "0x25aa978", "bytes": "dc821ef8"},
+    {"label": "Metadata name handle +0x58", "address": "0x25aaa00", "bytes": "80630191"},
+    {"label": "Name entry character pointer", "address": "0x2b84504", "bytes": "080040f9680000b4000140f9"},
+    {"label": "Name entry length +0x0C", "address": "0x2b844ec", "bytes": "010d40b9"},
+    {"label": "Name entry hash +0x10", "address": "0x2b8469c", "bytes": "001140b9"}
+  ]
+}
